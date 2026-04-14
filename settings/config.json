@@ -1,0 +1,20 @@
+{
+  "stu_number_length": 6,
+  "verify_num": 6,
+
+  "min_wh_rate": 1.6,
+  "max_wh_rate": 2.3,
+  "min_locate_area": 100,
+  "max_locate_area": 300,
+  "min_locate_none_zero_value": 80,
+  "max_locate_none_zero_value": 400,
+
+  "choice_resize_width": 600,
+  "choice_resize_height": 400,
+  "number_resize_width": 400,
+  "number_resize_height": 300,
+  "choice_none_zero_value": 100,
+  "number_none_zero_value": 60,
+  "answer_card_resize_width": 600,
+  "answer_card_resize_height": 800
+}
